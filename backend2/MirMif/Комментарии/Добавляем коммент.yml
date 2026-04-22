@@ -1,0 +1,25 @@
+info:
+  name: Добавляем коммент
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{base_url}}/api/articles/:id/comments"
+  params:
+    - name: id
+      value: "3"
+      type: path
+  body:
+    type: json
+    data: |-
+      {
+        "text": "Супер пупер мне все нравиться туутуту2"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

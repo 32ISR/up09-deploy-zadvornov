@@ -1,0 +1,19 @@
+info:
+  name: Удалить
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{base_url}}/api/articles/:id"
+  params:
+    - name: id
+      value: "8"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

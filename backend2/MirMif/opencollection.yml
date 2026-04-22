@@ -1,0 +1,29 @@
+opencollection: 1.0.0
+
+info:
+  name: MirMif
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AbWFpbC5jb20iLCJyb2xlIjoiYWRtaW4iLCJjcmVhdGVkQXQiOiIyMDI2LTA0LTE0IDE1OjAwOjEzIiwiaWF0IjoxNzc2MjIyNjQxLCJleHAiOjE3NzYzMDkwNDF9.l8k1ViCg-AdpvRn63o-a6_lHFvL1NKe6SQsFZoFji-g
+  variables:
+    - name: base_url
+      value: https://vigilant-space-pancake-694vgq776rxx246xq-3000.app.github.dev
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

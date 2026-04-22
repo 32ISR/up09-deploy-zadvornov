@@ -8,11 +8,25 @@ services:
       - NGINX_PORT=80
     volumes:
       - ./frontend:/usr/share/nginx/html
+      - ./nginx.conf:/etc/nginx/nginx.conf
     restart: unless-stopped
+    networks:
+      - my-app-network
 
   backend:
     container_name: backend
     build: ./backend/.
-    ports:
-      - "3000:3000"
     restart: unless-stopped
+    networks:
+      - my-app-network
+  
+  backend2:
+    container_name: backend2
+    build: ./backend2/.
+    restart: unless-stopped
+    networks:
+      - my-app-network
+
+networks:
+  my-app-network:
+

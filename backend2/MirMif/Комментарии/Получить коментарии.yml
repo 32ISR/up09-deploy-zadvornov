@@ -1,0 +1,19 @@
+info:
+  name: Получить коментарии
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{base_url}}/api/articles/:id/comments"
+  params:
+    - name: id
+      value: "3"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

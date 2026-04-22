@@ -1,0 +1,23 @@
+info:
+  name: Создать новую статью
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{base_url}}/api/articles"
+  body:
+    type: json
+    data: |-
+      { 
+        "title": "Новая легенда", 
+       "description": "Приключения Рахата в стране ГРИБОВ",
+       "mythology": "Русско-Казахская"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
